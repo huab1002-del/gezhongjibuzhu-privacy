@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="各种记不住应用隐私政策 - 了解我们如何保护您的数据和隐私">
+    <meta name="keywords" content="隐私政策, 数据保护, 个人信息, 各种记不住">
+    <title>隐私政策 - 各种记不住</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        header p {
+            font-size: 1.1em;
+            opacity: 0.95;
+        }
+        
+        .meta-info {
+            background: #f8f9fa;
+            padding: 15px 30px;
+            border-bottom: 1px solid #e9ecef;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .meta-item {
+            font-size: 0.95em;
+            color: #666;
+        }
+        
+        .meta-label {
+            font-weight: 600;
+            color: #333;
+        }
+        
+        main {
+            padding: 40px 30px;
+        }
+        
+        h2 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+        
+        h3 {
+            color: #764ba2;
+            font-size: 1.3em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: #f8f9fa;
+        }
+        
+        th {
+            background: #667eea;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        tr:hover {
+            background: #f0f2f5;
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        
+        .highlight strong {
+            color: #856404;
+        }
+        
+        .success-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .success-list li {
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        .success-list li:before {
+            content: "✅";
+            position: absolute;
+            left: 0;
+        }
+        
+        .contact-info {
+            background: #e7f3ff;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .contact-info p {
+            margin-bottom: 10px;
+        }
+        
+        .contact-info strong {
+            color: #0066cc;
+        }
+        
+        footer {
+            background: #f8f9fa;
+            padding: 30px;
+            text-align: center;
+            border-top: 1px solid #e9ecef;
+            color: #666;
+            font-size: 0.95em;
+        }
+        
+        .toc {
+            background: #f0f4ff;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .toc h3 {
+            margin-top: 0;
+            color: #667eea;
+        }
+        
+        .toc ol {
+            margin-left: 20px;
+        }
+        
+        .toc a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .toc a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+            
+            main {
+                padding: 20px;
+            }
+            
+            .meta-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            table {
+                font-size: 0.9em;
+            }
+            
+            th, td {
+                padding: 8px;
+            }
+        }
+        
+        .last-updated {
+            text-align: center;
+            color: #999;
+            font-size: 0.9em;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e9ecef;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧠 隐私政策</h1>
+            <p>各种记不住 - 保护您的数据和隐私</p>
+        </header>
+        
+        <div class="meta-info">
+            <div class="meta-item">
+                <span class="meta-label">最后更新:</span> 2024年1月
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">生效日期:</span> 2024年1月1日
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">版本:</span> 1.0
+            </div>
+        </div>
+        
+        <main>
+            <div class="toc">
+                <h3>📑 目录</h3>
+                <ol>
+                    <li><a href="#overview">概述</a></li>
+                    <li><a href="#collection">信息收集</a></li>
+                    <li><a href="#security">数据安全</a></li>
+                    <li><a href="#third-party">第三方服务</a></li>
+                    <li><a href="#children">儿童隐私</a></li>
+                    <li><a href="#retention">数据保留</a></li>
+                    <li><a href="#rights">您的权利</a></li>
+                    <li><a href="#changes">政策变更</a></li>
+                    <li><a href="#contact">联系我们</a></li>
+                    <li><a href="#compliance">法律合规</a></li>
+                    <li><a href="#regional">特定地区的权利</a></li>
+                    <li><a href="#processing">数据处理协议</a></li>
+                    <li><a href="#measures">安全措施</a></li>
+                    <li><a href="#faq">常见问题</a></li>
+                </ol>
+            </div>
+            
+            <h2 id="overview">1. 概述</h2>
+            <p>欢迎使用"各种记不住"应用(以下简称"本应用")。我们致力于保护您的隐私和个人数据。本隐私政策说明我们如何收集、使用、存储和保护您的信息。</p>
+            
+            <h2 id="collection">2. 信息收集</h2>
+            
+            <h3>2.1 我们不收集的信息</h3>
+            <p>本应用<strong>不收集</strong>以下信息:</p>
+            <ul>
+                <li>个人身份信息(姓名、电话、邮箱等)</li>
+                <li>位置信息</li>
+                <li>设备标识符</li>
+                <li>用户行为追踪数据</li>
+                <li>第三方服务的用户账户信息</li>
+            </ul>
+            
+            <h3>2.2 本地存储的信息</h3>
+            <p>本应用仅在您的设备本地存储以下信息:</p>
+            <ul>
+                <li><strong>笔记内容:</strong> 您创建的所有笔记和文本</li>
+                <li><strong>多媒体文件:</strong> 您拍摄的照片、录制的音频和视频</li>
+                <li><strong>倒数日信息:</strong> 您创建的倒数日提醒</li>
+                <li><strong>保险箱数据:</strong> 您保存在密码保险箱中的内容</li>
+                <li><strong>应用设置:</strong> 主题偏好、通知设置等</li>
+            </ul>
+            
+            <div class="highlight">
+                <strong>🔒 重要:</strong> 所有这些数据<strong>仅存储在您的设备上</strong>,不会上传到任何服务器。
+            </div>
+            
+            <h3>2.3 权限使用</h3>
+            <p>本应用请求以下设备权限:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>权限</th>
+                        <th>用途</th>
+                        <th>必需</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>相机</td>
+                        <td>拍照功能</td>
+                        <td>否</td>
+                    </tr>
+                    <tr>
+                        <td>麦克风</td>
+                        <td>录音功能</td>
+                        <td>否</td>
+                    </tr>
+                    <tr>
+                        <td>相册/媒体库</td>
+                        <td>选择照片和视频</td>
+                        <td>否</td>
+                    </tr>
+                    <tr>
+                        <td>通知</td>
+                        <td>倒数日提醒</td>
+                        <td>否</td>
+                    </tr>
+                    <tr>
+                        <td>文件访问</td>
+                        <td>导入导出笔记</td>
+                        <td>否</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p><strong>您可以在设备设置中随时启用或禁用这些权限。</strong></p>
+            
+            <h2 id="security">3. 数据安全</h2>
+            
+            <h3>3.1 本地加密</h3>
+            <ul>
+                <li><strong>保险箱密码:</strong> 使用设备的安全存储(SecureStore)加密存储</li>
+                <li><strong>敏感数据:</strong> 所有敏感数据在本地加密存储</li>
+            </ul>
+            
+            <h3>3.2 数据备份</h3>
+            <ul>
+                <li>您可以通过"导出笔记"功能将数据备份到设备存储或云服务</li>
+                <li>备份文件由您完全控制</li>
+            </ul>
+            
+            <h3>3.3 数据删除</h3>
+            <ul>
+                <li>删除应用时,所有本地数据将被清除</li>
+                <li>您可以在应用内手动删除任何笔记或数据</li>
+            </ul>
+            
+            <h2 id="third-party">4. 第三方服务</h2>
+            <p>本应用使用以下第三方服务:</p>
+            
+            <h3>4.1 Expo服务</h3>
+            <ul>
+                <li><strong>用途:</strong> 应用框架和更新</li>
+                <li><strong>数据:</strong> 仅用于应用功能,不收集个人数据</li>
+                <li><strong>隐私政策:</strong> <a href="https://expo.dev/privacy" target="_blank">https://expo.dev/privacy</a></li>
+            </ul>
+            
+            <h3>4.2 应用商店</h3>
+            <ul>
+                <li><strong>iOS App Store:</strong> <a href="https://www.apple.com/privacy/" target="_blank">Apple隐私政策</a></li>
+                <li><strong>Google Play Store:</strong> <a href="https://policies.google.com/privacy" target="_blank">Google隐私政策</a></li>
+            </ul>
+            
+            <h2 id="children">5. 儿童隐私</h2>
+            <p>本应用不针对13岁以下儿童设计。我们不会故意收集13岁以下儿童的个人信息。如果我们发现收集了儿童信息,将立即删除。</p>
+            
+            <h2 id="retention">6. 数据保留</h2>
+            <ul>
+                <li><strong>笔记数据:</strong> 在您删除前永久保留在您的设备上</li>
+                <li><strong>应用缓存:</strong> 可能在应用更新或重新安装时清除</li>
+                <li><strong>日志数据:</strong> 仅在设备上本地保留,不上传</li>
+            </ul>
+            
+            <h2 id="rights">7. 您的权利</h2>
+            <p>您对您的数据拥有完全控制权:</p>
+            <ul class="success-list">
+                <li><strong>访问:</strong> 您可以随时查看和导出您的数据</li>
+                <li><strong>修改:</strong> 您可以随时编辑或删除您的数据</li>
+                <li><strong>删除:</strong> 您可以删除应用以清除所有本地数据</li>
+                <li><strong>导出:</strong> 您可以导出数据为文本文件</li>
+            </ul>
+            
+            <h2 id="changes">8. 政策变更</h2>
+            <p>我们可能会不时更新本隐私政策。更新时,我们将:</p>
+            <ul>
+                <li>在应用中显示更新通知</li>
+                <li>更新"最后更新时间"</li>
+                <li>在必要时要求您同意新政策</li>
+            </ul>
+            <p>继续使用本应用表示您接受更新的隐私政策。</p>
+            
+            <h2 id="contact">9. 联系我们</h2>
+            <p>如果您对本隐私政策有任何疑问,请通过以下方式联系我们:</p>
+            <div class="contact-info">
+                <p><strong>📧 邮箱:</strong> support@gezhongjibuzhu.app</p>
+                <p><strong>🌐 网站:</strong> https://www.gezhongjibuzhu.app</p>
+                <p><strong>💬 反馈:</strong> 应用内反馈功能</p>
+            </div>
+            
+            <h2 id="compliance">10. 法律合规</h2>
+            <p>本隐私政策遵守以下法律:</p>
+            <ul>
+                <li><strong>中国:</strong> 《个人信息保护法》(PIPL)</li>
+                <li><strong>欧盟:</strong> 《通用数据保护条例》(GDPR)</li>
+                <li><strong>美国:</strong> 《儿童在线隐私保护法》(COPPA)</li>
+                <li><strong>其他:</strong> 适用的地方法律</li>
+            </ul>
+            
+            <h2 id="regional">11. 特定地区的权利</h2>
+            
+            <h3>11.1 欧盟用户(GDPR)</h3>
+            <p>您拥有以下权利:</p>
+            <ul>
+                <li><strong>访问权:</strong> 了解我们持有的关于您的数据</li>
+                <li><strong>更正权:</strong> 更正不准确的数据</li>
+                <li><strong>删除权:</strong> 在某些情况下删除您的数据</li>
+                <li><strong>限制处理权:</strong> 限制数据处理</li>
+                <li><strong>数据可携带权:</strong> 以可读格式获取您的数据</li>
+                <li><strong>反对权:</strong> 反对某些类型的处理</li>
+            </ul>
+            
+            <h3>11.2 加州用户(CCPA)</h3>
+            <p>您拥有以下权利:</p>
+            <ul>
+                <li><strong>知情权:</strong> 了解我们收集的数据</li>
+                <li><strong>删除权:</strong> 要求删除您的数据</li>
+                <li><strong>选择退出权:</strong> 选择退出数据销售</li>
+                <li><strong>不歧视权:</strong> 不会因行使权利而受到歧视</li>
+            </ul>
+            
+            <h3>11.3 中国用户</h3>
+            <p>我们遵守《个人信息保护法》:</p>
+            <ul>
+                <li>您的个人信息受法律保护</li>
+                <li>我们不会向第三方出售您的信息</li>
+                <li>您可以要求访问或删除您的信息</li>
+            </ul>
+            
+            <h2 id="processing">12. 数据处理协议</h2>
+            <p>本应用的数据处理方式:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>数据类型</th>
+                        <th>收集方式</th>
+                        <th>存储位置</th>
+                        <th>保留期限</th>
+                        <th>共享情况</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>笔记内容</td>
+                        <td>用户输入</td>
+                        <td>本地设备</td>
+                        <td>用户删除前</td>
+                        <td>不共享</td>
+                    </tr>
+                    <tr>
+                        <td>多媒体文件</td>
+                        <td>用户拍摄/录制</td>
+                        <td>本地设备</td>
+                        <td>用户删除前</td>
+                        <td>不共享</td>
+                    </tr>
+                    <tr>
+                        <td>倒数日数据</td>
+                        <td>用户创建</td>
+                        <td>本地设备</td>
+                        <td>用户删除前</td>
+                        <td>不共享</td>
+                    </tr>
+                    <tr>
+                        <td>保险箱数据</td>
+                        <td>用户输入</td>
+                        <td>本地设备(加密)</td>
+                        <td>用户删除前</td>
+                        <td>不共享</td>
+                    </tr>
+                    <tr>
+                        <td>应用设置</td>
+                        <td>自动保存</td>
+                        <td>本地设备</td>
+                        <td>应用卸载时删除</td>
+                        <td>不共享</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <h2 id="measures">13. 安全措施</h2>
+            <p>我们采取以下措施保护您的数据:</p>
+            <ul class="success-list">
+                <li>本地加密存储敏感数据</li>
+                <li>不收集不必要的个人信息</li>
+                <li>不与第三方共享用户数据</li>
+                <li>定期安全审计</li>
+                <li>及时修复安全漏洞</li>
+            </ul>
+            
+            <h2 id="faq">14. 常见问题</h2>
+            
+            <h3>Q: 我的笔记会被上传到云端吗?</h3>
+            <p><strong>A:</strong> 不会。所有笔记仅存储在您的设备上。</p>
+            
+            <h3>Q: 应用会追踪我的位置吗?</h3>
+            <p><strong>A:</strong> 不会。我们不请求或使用位置权限。</p>
+            
+            <h3>Q: 我的数据会被出售吗?</h3>
+            <p><strong>A:</strong> 不会。我们不出售、交易或转让用户数据。</p>
+            
+            <h3>Q: 如何导出我的数据?</h3>
+            <p><strong>A:</strong> 在设置中点击"导出所有笔记"即可导出为文本文件。</p>
+            
+            <h3>Q: 删除应用后数据会怎样?</h3>
+            <p><strong>A:</strong> 所有本地数据将从您的设备中删除。</p>
+            
+            <h2>15. 版本历史</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>版本</th>
+                        <th>日期</th>
+                        <th>更改</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1.0</td>
+                        <td>2024-01-01</td>
+                        <td>初始版本</td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+        
+        <footer>
+            <p><strong>感谢您对"各种记不住"的信任。我们致力于保护您的隐私。</strong></p>
+            <p>如有任何疑问,请随时联系我们。</p>
+            <div class="last-updated">
+                <p>此隐私政策最后更新于 2024年1月</p>
+                <p>© 2024 各种记不住. 保留所有权利。</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
